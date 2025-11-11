@@ -1,1 +1,4 @@
 project_id = "gkjfqewnciiinivsyquu"
+
+[functions.ai-aggregator]
+verify_jwt = false
